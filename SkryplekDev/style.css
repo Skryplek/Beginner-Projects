@@ -1,0 +1,377 @@
+body {
+    margin: 0 auto;
+    background-color: black;
+    font-family: 'Inter', sans-serif;
+    color: white;
+}
+
+.circle-blur {
+    border: 1px solid rgba(0, 0, 255, 0);
+    border-radius: 50%;
+    background-color: rgb(0, 153, 255);
+    filter: blur(70px);
+    position: absolute;
+    animation: pulsowanie 3s infinite alternate linear;
+    opacity: 1;
+    z-index: -1;
+}
+
+@keyframes pulsowanie {
+    0% {
+        opacity: 0;
+        transform: scale(0);
+    } 50% {
+        opacity: 0.5;
+        transform: scale(0.5);
+    } 100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.circle-1 {
+    width: 140px;
+    height: 140px;
+    top: 400px;
+    left: 160px;
+}
+
+.circle-2 {
+    width: 140px;
+    height: 140px;
+    top: 170px;
+    right: 130px;
+    animation-delay: 2s;
+    opacity: 0;
+}
+
+.circle-3 {
+    width: 120px;
+    height: 120px;
+    top: 550px;
+    right: 600px;
+    animation-delay: 4s;
+    opacity: 0;
+}
+
+.circle-4 {
+    width: 120px;
+    height: 120px;
+    top: 200px;
+    right: 800px;
+    animation-delay: 5s;
+    opacity: 0;
+}
+
+.navbar {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap: 15px;
+}
+
+.btn-navbar {
+    border: none;
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 12px;
+    cursor: pointer;
+    position: relative;
+}
+
+.btn-navbar::before {
+    content: "";
+    position: absolute;
+    bottom: 2px;
+    height: 3px;
+    background: rgb(0, 153, 255);
+    opacity: 0;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    border-radius: 30px;
+    box-shadow: 0 0 5px rgb(0, 153, 255);
+}
+
+.btn-1::before {
+    width: 86%;
+}
+
+.btn-2::before {
+    width: 78%;
+}
+
+.btn-3::before {
+    width: 77%;
+}
+
+.btn-navbar:hover::before {
+    opacity: 1;
+    transform: scaleX(1)
+}
+
+.name {
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.blue {
+    color: rgb(0, 153, 255);
+}
+
+.btn-menu {
+    border: none;
+    background-color: black;
+    margin-left: -120px;
+    cursor: pointer;
+}
+
+.menu-icon {
+    width: 33px;
+}
+
+.all-nav {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 50px;
+    border: 2px solid rgba(0, 119, 255, 0.658);
+    width: 900px;
+    height: 55px;
+    border-radius: 0 0 40px 40px;
+    margin: 0 auto;
+    border-top: none;
+    padding: 10px;
+    box-shadow: 0 0 10px rgb(0, 119, 255);
+    animation: wyjscie 1s ease;
+}
+
+@keyframes wyjscie {
+    0% {
+        opacity: 0;
+        transform: translateY(-200px)
+    } 100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    
+}
+
+.main {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-around;
+    margin-top: 200px;
+    gap: 50px;
+}
+
+.name-main {
+    font-size: 44px;
+    margin-bottom: 10px;
+    animation: kolor1 2s infinite alternate linear, ukazanie 1s ease;
+    font-weight: 600;
+}
+
+@keyframes ukazanie {
+    0% {
+        opacity: 0;
+        transform: translateX(-200px);
+    } 100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.name-span {
+    animation: kolor2 2s infinite alternate linear;
+}
+
+@keyframes kolor1 {
+    0% {
+        color: white;
+    } 100% {
+        color: rgb(0, 119, 255);
+    }
+}
+
+@keyframes kolor2 {
+    0% {
+        color: rgb(0, 153, 255);
+    } 100% {
+        color: white;
+    }
+}
+
+
+.description {
+    font-size: 20px;
+    color: rgb(212, 212, 212);
+    margin-top: 0;
+    animation: ukazanie 1s ease;
+    opacity: 1;
+    animation-delay: 0.5s;
+    animation-fill-mode: backwards;
+}   
+
+.coding {
+    position: relative;
+    border: 12px solid rgb(41, 41, 41);
+    border-top: 28px solid rgb(41, 41, 41);
+    width: 420px;
+    height: 360px;
+    border-radius: 10px;
+    box-sizing: border-box;
+    background-color: black;
+    z-index: 100;
+    animation: prawo-wyjscie 1s ease;
+}
+
+@keyframes prawo-wyjscie {
+    0% {
+        opacity: 0;
+        transform: translateX(200px);
+    } 100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.laptop-camera {
+    border: 7px solid rgb(41, 41, 41);
+    width: 100px;
+    margin: 0 auto;
+    border-radius: 0 0 5px 5px;
+}
+
+.circle {
+    display: flex;
+    position: absolute;
+    margin-top: -32px;
+    margin-left: 15px;
+    gap: 10px;
+}
+
+.circle-main {
+    border: 1px solid rgba(0, 0, 0, 0);
+    width: 10px;
+    height: 10px;
+    opacity: 1;
+    border-radius: 50%;
+}
+
+.circle-main1 {
+    background: red;
+}
+
+.circle-main2 {
+    background: rgb(255, 230, 0);
+}
+
+.circle-main3 {
+    background: rgb(52, 223, 0);
+}
+
+.cyan {
+    color: rgb(0, 110, 255);
+}
+
+.white {
+    color: white;
+}
+
+.code-main {
+    font-size: 17px;
+    margin-left: -280px;
+    margin-top: -30px;
+}
+
+.language {
+    display: flex;
+    gap: 35px;
+}
+
+.language-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: ukazanie-prawo 0.5s ease;
+    animation-fill-mode: backwards;
+}
+
+.language-content:nth-child(2) {
+    animation-delay: 0.5s;
+    animation-fill-mode: backwards;
+}
+
+.language-content:nth-child(3) {
+    animation-delay: 1s;
+    animation-fill-mode: backwards;
+}
+
+@keyframes ukazanie-prawo {
+    0% {
+        opacity: 0;
+        transform: translateX(200px)
+    } 100% {
+        opacity: 1;
+        transform: translateX(0)
+    }
+}
+
+.icon-language {
+    width: 40px;
+    z-index: 100;
+    margin-bottom: 0;
+}
+
+.language-name {
+    margin-top: 5px;
+    font-weight: 600;
+}
+
+.main-all-btn {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+@keyframes ukazanie-dol {
+    0% {
+        opacity: 0;
+        transform: translateY(200px);
+    } 100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.main-btn {
+    border: none;
+    background: none;
+    color: white;
+    font-size: 19px;
+    border: 2px solid rgb(0, 153, 255);
+    padding: 10px;
+    border-radius: 13px;
+    padding-left: 20px;
+    padding-right: 20px;
+    cursor: pointer;
+    transition: color 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    animation: ukazanie-dol 1s ease;
+}
+
+.main-btn:nth-child(2) {
+    animation-delay: 0.5s;
+    animation-fill-mode: backwards;
+}
+
+.main-btn:hover {
+    background: rgb(0, 153, 255);
+    color: black;
+    box-shadow: 0 0 10px rgb(0, 153, 255);
+}
